@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsArrayList", "EsArrayList\EsArrayList.csproj", "{A8E95FC9-3B98-425A-84AB-99704DED8C50}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8E95FC9-3B98-425A-84AB-99704DED8C50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E95FC9-3B98-425A-84AB-99704DED8C50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8E95FC9-3B98-425A-84AB-99704DED8C50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8E95FC9-3B98-425A-84AB-99704DED8C50}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E40BAEEE-F8AC-443E-A6F0-EC916AC67E9E}
+	EndGlobalSection
+EndGlobal
